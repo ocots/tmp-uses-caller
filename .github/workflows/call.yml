@@ -1,0 +1,6 @@
+name: call
+on:
+  workflow_dispatch:
+jobs:
+  call:
+    uses: ocots/tmp-uses-callee/.github/workflows/hello.yml@v1
