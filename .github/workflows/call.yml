@@ -3,4 +3,4 @@ on:
   workflow_dispatch:
 jobs:
   call:
-    uses: ocots/tmp-uses-callee/.github/workflows/hello.yml@v1
+    uses: ocots/tmp-uses-callee-renamed/.github/workflows/hello.yml@v1
